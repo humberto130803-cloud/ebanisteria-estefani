@@ -1,0 +1,24 @@
+{
+  "google": {
+    "name": "Ebanisteria y carpintería Estefani",
+    "category": "Ebanista",
+    "address": "altos del hipodromo, C. e casa # 130, Panamá, Provincia de Panamá",
+    "phone": "6520-7414",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 9 a.m. a 5 p.m., Copiar el horario de atención"
+    },
+    "rating": "",
+    "review_count": "",
+    "reviews": [],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T09:37:59.881199"
+}
